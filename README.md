@@ -1,7 +1,5 @@
 # GameIcons
 
-![GameIcons ](Screenshots/logo.jpg)
-
 Built with AI, tailored by me. 
 
 A PowerShell script that builds and maintains a single **Games** folder in your Windows Start Menu, pulling from every game launcher you have installed.
